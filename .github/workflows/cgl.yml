@@ -1,14 +1,15 @@
 name: CGL
 on:
   push:
-    branches:
-      - '**'
+    branches: [main, 'renovate/**']
+  pull_request: ~
 
-permissions:
-  contents: read
+permissions: {}
 
 jobs:
   cgl:
     uses: konradmichalik/reusable-github-actions/.github/workflows/cgl.yml@4fc276155ef99a45885311ff9fb0971cf3ae72ab # 1.1.1
+    permissions:
+      contents: read
     with:
       php-version: '8.4'
