@@ -1,0 +1,19 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: 0.1.1
+_src_path: git@github.com:konradmichalik/php-package-template.git
+author_email: km@move-elevator.de
+author_name: Konrad Michalik
+cgl: true
+composer_name: move-elevator/composer-translation-validator
+copyright_year: 2026
+description: A Composer plugin that validates translations files in your project regarding
+    mismatches between language source and target files.
+license: GPL-3.0-or-later
+maintainer: konradmichalik
+own_tests: true
+package_name: composer-translation-validator
+php_max: '8.6'
+php_min: '8.2'
+php_namespace: MoveElevator\ComposerTranslationValidator
+rector: true
+vendor: move-elevator

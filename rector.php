@@ -13,19 +13,14 @@ declare(strict_types=1);
 
 use Rector\Config\RectorConfig;
 use Rector\Renaming\Rector\MethodCall\RenameMethodRector;
-use Rector\Set\ValueObject\LevelSetList;
 use Rector\TypeDeclaration\Rector\ClassMethod\AddVoidReturnTypeWhereNoReturnRector;
-use Rector\ValueObject\PhpVersion;
 
 return RectorConfig::configure()
     ->withPaths([
         __DIR__.'/src',
         __DIR__.'/tests/src',
     ])
-    ->withPhpVersion(PhpVersion::PHP_82)
-    ->withSets([
-        LevelSetList::UP_TO_PHP_82,
-    ])
+    ->withPhpSets()
     ->withComposerBased(symfony: true)
     ->withRules([
         AddVoidReturnTypeWhereNoReturnRector::class,
