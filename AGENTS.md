@@ -6,7 +6,7 @@ Guidance for coding agents working in this repository.
 
 `move-elevator/composer-translation-validator` is a Composer plugin (and standalone CLI) that validates translation files (XLIFF, YAML, JSON, PHP). It provides the `validate-translations` command to find mismatches between language files, duplicate keys, schema issues and more.
 
-- PHP: `~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0`
+- PHP: `~8.3.0 || ~8.4.0 || ~8.5.0`
 - Composer plugin API: `^1.0 || ^2.0`
 - Symfony components (config, console, filesystem, translation, yaml): `^6.0 || ^7.0 || ^8.0`
 - License: GPL-3.0-or-later
@@ -61,7 +61,7 @@ Documentation site (Node): `npm run docs:dev`, `npm run docs:build`, `npm run do
 - Single file: `vendor/bin/phpunit tests/src/Validator/MismatchValidatorTest.php`
 - Single method: `vendor/bin/phpunit --filter testMethodName`
 - Coverage reports are written to `.build/coverage/` (HTML in `.build/coverage/html/`).
-- CI runs `composer test` on a matrix of PHP 8.2 to 8.5, Symfony 6 to 8 and Composer 2.2 to 2.9. A separate job runs `composer test:coverage` with Xdebug on PHP 8.4 and uploads to Coveralls.
+- CI runs `composer test` on a matrix of PHP 8.3 to 8.5, Symfony 6 to 8 and Composer 2.2 to 2.9. A separate job runs `composer test:coverage` with Xdebug on PHP 8.4 and uploads to Coveralls.
 
 ## Code style and static analysis
 

@@ -26,7 +26,7 @@ use function sprintf;
  */
 class SchemaValidator
 {
-    private const SCHEMA_PATH = __DIR__.'/../../schema/translation-validator.schema.json';
+    private const string SCHEMA_PATH = __DIR__.'/../../schema/translation-validator.schema.json';
 
     /**
      * @param array<string, mixed> $data

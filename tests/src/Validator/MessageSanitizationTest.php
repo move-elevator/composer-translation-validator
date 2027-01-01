@@ -27,7 +27,7 @@ use Symfony\Component\Console\Formatter\OutputFormatter;
  */
 final class MessageSanitizationTest extends TestCase
 {
-    private const HOSTILE = "k1\n::error file=x::PWNED<bg=red>RED</>\e[2J<href=https://evil.example>x</>";
+    private const string HOSTILE = "k1\n::error file=x::PWNED<bg=red>RED</>\e[2J<href=https://evil.example>x</>";
 
     /**
      * @return iterable<string, array{ValidatorInterface, array<mixed>}>

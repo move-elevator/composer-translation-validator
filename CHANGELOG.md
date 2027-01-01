@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- chore[!!!]: drop support for PHP 8.2, the Composer plugin requires PHP 8.3 or higher
+
 ## [1.8.0] - 2026-11-26
 
 - fix[!!!]: run `DuplicateValuesValidator` and `KeyNamingConventionValidator` only when `only` names them, a non-empty `skip` no longer switches them on and `skip: []` no longer runs every validator

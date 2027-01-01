@@ -32,7 +32,7 @@ class ConfigReader
      * directory would allow arbitrary code execution. A PHP config must be opted
      * into explicitly via the `--config` option.
      */
-    private const AUTO_DETECTION_FILES = [
+    private const array AUTO_DETECTION_FILES = [
         'translation-validator.json',
         'translation-validator.yaml',
         'translation-validator.yml',

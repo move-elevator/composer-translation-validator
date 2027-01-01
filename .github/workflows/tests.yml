@@ -16,18 +16,6 @@ jobs:
     strategy:
       matrix:
         include:
-          # Lowest PHP, Lowest Compatible Symfony, Lowest Composer
-          - php: '8.2'
-            symfony_constraint: '^6.0'
-            composer_version: '2.2'
-            name_suffix: ' (PHP 8.2, Symfony 6.x, Composer 2.2)'
-
-          # PHP 8.2, Symfony 6.x, Highest Composer
-          - php: '8.2'
-            symfony_constraint: '^6.0'
-            composer_version: '2.9'
-            name_suffix: ' (PHP 8.2, Symfony 6.x, Composer 2.9)'
-
           # PHP 8.3, Symfony 6.x, Lowest Composer
           - php: '8.3'
             symfony_constraint: '^6.0'

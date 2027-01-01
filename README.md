@@ -33,7 +33,7 @@ composer require --dev move-elevator/composer-translation-validator
 ```
 
 > [!IMPORTANT]
-> The plugin needs PHP 8.2 or higher and Composer 2.2 or higher. The standalone PHAR, the GitHub Action and the GitLab CI template need PHP 8.4.1 or higher, see the [installation guide](https://move-elevator.github.io/composer-translation-validator/getting-started/installation) for details.
+> The plugin needs PHP 8.3 or higher and Composer 2.2 or higher. The standalone PHAR, the GitHub Action and the GitLab CI template need PHP 8.4.1 or higher, see the [installation guide](https://move-elevator.github.io/composer-translation-validator/getting-started/installation) for details.
 
 ## 🚀 Quick start
 
