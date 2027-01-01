@@ -39,7 +39,7 @@ class HtmlTagValidator extends AbstractValidator implements ValidatorInterface
      *
      * @var string[]
      */
-    private const VOID_ELEMENTS = [
+    private const array VOID_ELEMENTS = [
         'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input',
         'link', 'meta', 'param', 'source', 'track', 'wbr',
     ];
