@@ -13,7 +13,7 @@ maintainer: konradmichalik
 own_tests: true
 package_name: composer-translation-validator
 php_max: '8.6'
-php_min: '8.2'
+php_min: '8.3'
 php_namespace: MoveElevator\ComposerTranslationValidator
 rector: true
 vendor: move-elevator
